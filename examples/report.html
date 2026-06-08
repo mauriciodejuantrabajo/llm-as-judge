@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<title>llm-as-judge · calibración (pairwise)</title>
+<style>
+  body { font-family: system-ui, sans-serif; background:#0d0f1a; color:#e6e8f5; margin:0; padding:32px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; }
+  .meta { color:#9aa3d4; margin-bottom:16px; }
+  .chips { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:22px; }
+  .chip { border:1px solid rgba(129,140,248,.4); border-radius:999px; padding:6px 14px;
+           background:rgba(129,140,248,.1); font-size:.9rem; }
+  .chip b { color:#c7d2fe; }
+  table { border-collapse:collapse; width:100%; font-size:.92rem; }
+  th, td { border:1px solid #2a2f45; padding:8px 12px; text-align:center; }
+  th { background:#161a2e; color:#c7d2fe; }
+  td.q { text-align:left; max-width:560px; }
+  td.q .a { color:#8b93b8; font-size:.82rem; margin-top:4px; }
+  td.c { color:#9aa3d4; font-size:.82rem; }
+</style></head>
+<body>
+  <h1>⚖️ Calibración del juez — modo pairwise</h1>
+  <div class="meta">Juez: <code>minimax-m3:cloud</code> · acuerdo (kappa) <b>sustancial</b></div>
+  <div class="chips"><span class="chip"><b>accuracy</b> 0.750</span><span class="chip"><b>cohen_kappa</b> 0.600 · sustancial</span><span class="chip"><b>consistency</b> 1.000</span></div>
+  <table><tr><th>Pregunta</th><th>Humano</th><th>Juez</th><th></th><th>swap</th></tr><tr><td class='q'>¿Qué es el overfitting en machine learning?</td><td>A</td><td>A</td><td>✅</td><td class='c'>consistente</td></tr><tr><td class='q'>¿Cómo se hace un café espresso?</td><td>B</td><td>B</td><td>✅</td><td class='c'>consistente</td></tr><tr><td class='q'>¿Qué es la velocidad de la luz?</td><td>tie</td><td>A</td><td>⚠️</td><td class='c'>consistente</td></tr><tr><td class='q'>¿Quién escribió el Quijote?</td><td>A</td><td>A</td><td>✅</td><td class='c'>consistente</td></tr><tr><td class='q'>¿Qué es HTTP?</td><td>B</td><td>B</td><td>✅</td><td class='c'>consistente</td></tr><tr><td class='q'>¿Cuál es el río más largo del mundo?</td><td>tie</td><td>B</td><td>⚠️</td><td class='c'>consistente</td></tr><tr><td class='q'>¿Qué hace un compilador?</td><td>A</td><td>A</td><td>✅</td><td class='c'>consistente</td></tr><tr><td class='q'>¿Qué es una base de datos relacional?</td><td>B</td><td>B</td><td>✅</td><td class='c'>consistente</td></tr></table>
+</body></html>

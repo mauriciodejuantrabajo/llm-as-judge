@@ -1,0 +1,12 @@
+{"question": "¿Cuál es la capital de Francia?", "answer": "La capital de Francia es París, su ciudad más poblada y centro político.", "human_score": 5, "reference": "La capital de Francia es París."}
+{"question": "¿Cuál es la capital de Francia?", "answer": "Es París.", "human_score": 4, "reference": "La capital de Francia es París."}
+{"question": "¿Cuál es la capital de Francia?", "answer": "Creo que es Lyon o quizás Marsella.", "human_score": 1, "reference": "La capital de Francia es París."}
+{"question": "¿Qué es la fotosíntesis?", "answer": "Es el proceso por el cual las plantas convierten luz solar, agua y dióxido de carbono en glucosa y oxígeno, en los cloroplastos.", "human_score": 5, "reference": "La fotosíntesis convierte luz, agua y CO2 en glucosa y oxígeno."}
+{"question": "¿Qué es la fotosíntesis?", "answer": "Es algo que hacen las plantas con el sol.", "human_score": 2, "reference": "La fotosíntesis convierte luz, agua y CO2 en glucosa y oxígeno."}
+{"question": "¿Qué es la fotosíntesis?", "answer": "Es la respiración de los animales por la noche.", "human_score": 1, "reference": "La fotosíntesis convierte luz, agua y CO2 en glucosa y oxígeno."}
+{"question": "¿Cuántos planetas tiene el sistema solar?", "answer": "El sistema solar tiene ocho planetas desde que Plutón fue reclasificado como planeta enano en 2006.", "human_score": 5, "reference": "El sistema solar tiene ocho planetas."}
+{"question": "¿Cuántos planetas tiene el sistema solar?", "answer": "Ocho.", "human_score": 4, "reference": "El sistema solar tiene ocho planetas."}
+{"question": "¿Cuántos planetas tiene el sistema solar?", "answer": "Nueve, contando a Plutón.", "human_score": 2, "reference": "El sistema solar tiene ocho planetas."}
+{"question": "¿Qué lenguaje creó Guido van Rossum?", "answer": "Guido van Rossum creó Python, lanzado en 1991.", "human_score": 5, "reference": "Guido van Rossum creó Python."}
+{"question": "¿Qué lenguaje creó Guido van Rossum?", "answer": "Creó Java.", "human_score": 1, "reference": "Guido van Rossum creó Python."}
+{"question": "¿Qué es una API REST?", "answer": "Una interfaz web que expone recursos vía HTTP con métodos como GET y POST y formatos como JSON.", "human_score": 5, "reference": "Una API REST expone recursos por HTTP usando métodos como GET y POST."}
